@@ -1,4 +1,4 @@
-package de.fhdortmund.javaquest;
+package de.fhdortmund.javaquest.controller;
 
 import java.util.Map;
 
